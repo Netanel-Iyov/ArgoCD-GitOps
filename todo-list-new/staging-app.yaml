@@ -22,7 +22,7 @@ spec:
         
           deployment:
             apiContainer:
-              image: harbor.niyov.com/applications/todo-list-api-staging:2.0.2
+              image: harbor.niyov.com/applications/todo-list-api-staging:2.0.3
               requests:
                 cpu: "200m"
               limits:
@@ -41,7 +41,7 @@ spec:
         
           deployment:
             clientContainer:
-              image: harbor.niyov.com/applications/todo-list-client-staging:2.0.2
+              image: harbor.niyov.com/applications/todo-list-client-staging:2.0.3
               requests:
                 cpu: "100m"
               limits:
