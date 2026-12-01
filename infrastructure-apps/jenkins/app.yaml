@@ -53,6 +53,7 @@ spec:
             - pipeline-utility-steps
             - rebuild
             - blueocean
+            - docker-workflow
           JCasC:
             defaultConfig: true
             configScripts:
