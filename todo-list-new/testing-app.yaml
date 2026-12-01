@@ -10,7 +10,7 @@ spec:
   source:
     path: .
     repoURL: 'https://github.com/Netanel-Iyov/Todo-List-Chart.git'
-    targetRevision: v1.0.2
+    targetRevision: v1.0.3
     helm:
       values: |
         global:
@@ -57,9 +57,6 @@ spec:
         db:
           deployment:
             volumes:
-              pv:
-                name: todo-list-db-pv-testing
-                hostPath: /nfs/volumes/todo-list-mongo-db-testing
               pvc:
                 name: todo-list-db-pvc-testing
   sources: []
